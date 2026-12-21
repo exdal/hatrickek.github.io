@@ -22,6 +22,18 @@ On your iPhone. Crude Earth has no accounts and doesn't upload your progress. De
 
 Some boosts, such as double income or a faster drill, are rewards for watching a short video ad. An ad plays only when you tap one of those boosts or "Double it" on the welcome-back screen. Finish the video to get the reward.
 
+### What does the Premium Pass do?
+
+The Premium Pass is a one-time purchase. Boosts start without an ad, your offline earnings are doubled every time you come back, and the game shows no ads.
+
+### I bought the Premium Pass but don't have it
+
+Open **Settings → Premium → Restore purchases** in the game while signed in to the same Apple Account you bought it with. If it still doesn't appear, email us.
+
+### How do I get a refund?
+
+Purchases are handled by Apple. Request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com). After a refund, the Premium Pass is removed from the game.
+
 ### How do I change my ad privacy choices?
 
 - **Tracking:** open the Settings app, then **Privacy & Security → Tracking**, and turn tracking off for Crude Earth.
