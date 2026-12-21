@@ -25,7 +25,7 @@ Some boosts, such as double income or a faster drill, are rewards for watching a
 ### How do I change my ad privacy choices?
 
 - **Tracking:** open the Settings app, then **Privacy & Security → Tracking**, and turn tracking off for Crude Earth.
-- **Age and consent:** the first time you open the game, it asks your age and, in the European Economic Area and the United Kingdom, for your consent to personalized ads. To answer again, delete and reinstall the game, or email us.
+- **Age and consent:** the first time you open the game, it asks your age and, in the European Economic Area and the United Kingdom, for your consent to personalized ads. To change your consent, open **Settings → Privacy choices** in the game (the button appears where consent applies). To answer the age question again, delete and reinstall the game, or email us.
 
 ## Privacy
 

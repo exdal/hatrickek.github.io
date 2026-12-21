@@ -38,7 +38,7 @@ Each of them handles this information under its own privacy policy, for example 
 - **Age:** the first time you open Crude Earth, it asks your age. Players under 13 get only ads that aren't personalized.
 - **Consent:** in the European Economic Area and the United Kingdom, Crude Earth shows Google's consent form before personalized ads are requested.
 - **Tracking:** Crude Earth asks for permission to track you. If you don't allow it, the networks don't receive your advertising identifier. You can change this at any time in the Settings app under **Privacy & Security → Tracking**.
-- To answer the age and consent questions again, delete and reinstall the game, or email us.
+- To change your consent, open **Settings → Privacy choices** in the game (the button appears where consent applies). To answer the age question again, delete and reinstall the game, or email us.
 
 ## Analytics
 
