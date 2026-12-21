@@ -11,7 +11,7 @@ This policy explains what information the Crude Earth game for iPhone ("Crude Ea
 ## The short version
 
 - Your progress stays on your device. Crude Earth has no accounts and doesn't ask for your name, email or phone number.
-- Crude Earth shows video ads that you choose to watch for in-game rewards. The ads come from Yodo1 and the advertising networks it works with, which collect device and usage information to show and measure them.
+- Crude Earth shows video ads that you choose to watch for in-game rewards, and occasional short ads when you close a menu. The ads come from Yodo1 and the advertising networks it works with, which collect device and usage information to show and measure them.
 - The optional Premium Pass is sold through Apple. We never see your payment details.
 - Crude Earth asks for your age and, where the law requires it, for your consent before ads are personalized. It asks for permission to track you across other companies' apps and websites, and works the same whatever you answer.
 
@@ -25,7 +25,7 @@ The Premium Pass is an optional one-time in-app purchase. Apple processes the pa
 
 ## Ads
 
-Crude Earth plays a video ad only when you tap a reward that asks for one, such as a boost or "Double it" on the welcome-back screen. With the Premium Pass, it shows no ads.
+Crude Earth plays a video ad when you tap a reward that asks for one, such as a boost or "Double it" on the welcome-back screen. After your first 15 minutes of play, it may also show a short ad when you close a menu, spaced several minutes apart. With the Premium Pass, it shows no ads.
 
 The ads are served by Yodo1's MAS platform, which picks an ad from advertising networks it works with. The networks in Crude Earth are AppLovin, Google AdMob, Unity Ads, ironSource, Mintegral, Pangle, Liftoff (Vungle), Meta Audience Network, InMobi, Moloco, BidMachine, DT Exchange, Bigo Ads and Yodo1's own ads. Yodo1 also uses AppHarbr to block harmful or broken ads.
 

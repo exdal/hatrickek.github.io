@@ -20,7 +20,7 @@ On your iPhone. Crude Earth has no accounts and doesn't upload your progress. De
 
 ### Why did a video ad play?
 
-Some boosts, such as double income or a faster drill, are rewards for watching a short video ad. An ad plays only when you tap one of those boosts or "Double it" on the welcome-back screen. Finish the video to get the reward.
+Some boosts, such as double income or a faster drill, are rewards for watching a short video ad: tap the boost or "Double it" on the welcome-back screen and finish the video to get the reward. After your first 15 minutes of play, a short ad may also play when you close a menu, at most once every few minutes and never right after a reward ad. The Premium Pass removes all of them.
 
 ### What does the Premium Pass do?
 
