@@ -1,5 +1,8 @@
 ---
 title: Poff Privacy Policy
+redirect_from:
+  - /privacy/
+  - /privacy.html
 ---
 
 # Poff Privacy Policy
