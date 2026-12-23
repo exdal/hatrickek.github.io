@@ -8,7 +8,7 @@ Steer Tick, a wind-up beetle, up a clock tower full of loose clockwork. Dodge th
 
 ## Contact
 
-Need help, found a bug, or have an idea? Email [hatrickek@outlook.com](mailto:hatrickek@outlook.com) and we'll get back to you within a few days.
+Need help, found a bug, or have an idea? Email [surrealisgames@gmail.com](mailto:surrealisgames@gmail.com) and we'll get back to you within a few days.
 
 Please include your phone model, iOS or Android version, and the steps that led to the problem.
 
