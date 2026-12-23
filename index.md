@@ -20,6 +20,12 @@ Drag a rusty drill through the earth, strike oil, and grow a network of machines
 
 [Support](crude-earth/) · [Privacy Policy](crude-earth/privacy)
 
+### Tick Tower
+
+Steer a wind-up beetle up a clock tower, dodge loose clockwork, then turn gold and smash it.
+
+[Support](tick-tower/) · [Privacy Policy](tick-tower/privacy)
+
 ## Contact
 
 Need help, found a bug, or have an idea? Email [hatrickek@outlook.com](mailto:hatrickek@outlook.com) and we'll get back to you within a few days. Please say which app or game you're writing about.

@@ -79,3 +79,5 @@ If a future version of Tick Tower changes how it handles information, this polic
 ## Contact
 
 For questions about this policy, email [surrealisgames@gmail.com](mailto:surrealisgames@gmail.com).
+
+[Back to Tick Tower Support](./)
